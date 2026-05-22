@@ -2,7 +2,7 @@
 
 A simple starter project.
 
-## Geting Started
+## Getting Started
 
 Clone the repo and open `hello.py`:
 
@@ -12,6 +12,6 @@ cd hello-world
 python hello.py
 ```
 
-## Requirments
+## Requirements
 
 - Python 3.8+
